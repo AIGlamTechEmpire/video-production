@@ -7,6 +7,11 @@ exhausted. That is the whole argument in one frame — nobody has to explain it.
 
 **Where it lands:** `HUMAN-LED. AGENT-POWERED. HUMAN INTELLIGENCE FIRST. AI TECH LAST.`
 
+> **Building this without HeyGen?** See [`09-six-panel-higgsfield.md`](09-six-panel-higgsfield.md).
+> Same script, Higgsfield/Seedance panels plus your own recorded voiceover. At panel size lip sync
+> is invisible, so that route is arguably the better one. The composite spec at the bottom of this
+> file applies to both.
+
 ---
 
 ## THE BUILD IN ONE PARAGRAPH
