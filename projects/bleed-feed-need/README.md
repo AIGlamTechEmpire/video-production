@@ -19,6 +19,7 @@ excellent branding. **The exercise:** the room writes a list, circles one line, 
 | 05 | [`05-cta-kit.md`](05-cta-kit.md) | Three CTA mechanics — QR, keyword, booked session. Pick one, use it everywhere. |
 | 06 | [`06-video-edit-spec.md`](06-video-edit-spec.md) | Speed pass, music bed levels and cue map, captions, export presets. |
 | 07 | [`07-seedance-prompts.md`](07-seedance-prompts.md) | Seedance 2.5 prompts and settings for the four hero plates. |
+| 08 | [`08-six-panel-heygen.md`](08-six-panel-heygen.md) | The six-office panel video — script, HeyGen render list, composite spec. |
 
 ## Regenerate 02 and 03 after any edit to 01
 
@@ -33,6 +34,15 @@ python3 scripts/build_scripts.py projects/bleed-feed-need
 **Runtime:** 6:52 built, landing at 7:00 once the CTA mechanic is pasted into `[12]`.
 **Word count:** 817 spoken.
 
+### Two videos in this project
+
+| Piece | Built from | Runtime |
+|---|---|---|
+| **The keynote** — files 01–07 | You on camera, Seedance plates for the open and end card | 7:00 |
+| **Six Offices** — file 08 | HeyGen photo avatars, one per panel of the grid | 1:38 / 0:58 cut |
+
+They share a voice, a music bed, and a closing line, so they work as one campaign.
+
 ### Still needs Pinky
 
 Everything below is marked `[INSERT — …]` in the files. Nothing was guessed.
@@ -42,6 +52,8 @@ Everything below is marked `[INSERT — …]` in the files. Nothing was guessed.
 - [ ] **What they get back** — one sentence, and how fast it arrives
 - [ ] **The album track** — which one from the Suno Pro folder, copied into `assets/`
 - [ ] **The distributor** — for whitelisting your own music against Content ID
+- [ ] **Six full-res panel stills** — the originals behind the grid, or crops for me to upscale
+- [ ] **HeyGen Creator plan** — the free tier caps at 720p and burns a watermark
 
 ### Do not cut
 
