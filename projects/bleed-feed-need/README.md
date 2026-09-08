@@ -21,6 +21,7 @@ excellent branding. **The exercise:** the room writes a list, circles one line, 
 | 07 | [`07-seedance-prompts.md`](07-seedance-prompts.md) | Seedance 2.5 prompts and settings for the four hero plates. |
 | 08 | [`08-six-panel-heygen.md`](08-six-panel-heygen.md) | The six-office panel video — script, HeyGen render list, composite spec. |
 | 09 | [`09-six-panel-higgsfield.md`](09-six-panel-higgsfield.md) | The same panel video built on Higgsfield/Seedance with your own voiceover — no HeyGen. |
+| 10 | [`10-image-prompts-chatgpt.md`](10-image-prompts-chatgpt.md) | Paste-ready prompt to generate the twelve source images, plus the image-to-line index. |
 
 ## Regenerate 02 and 03 after any edit to 01
 
