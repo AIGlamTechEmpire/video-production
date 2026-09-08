@@ -73,13 +73,41 @@ One full-frame image per office. **Not crops from the grid** — separate render
 frame. Same rooms, same wardrobe, same woman. This is the one input that decides whether the whole
 thing looks expensive or cheap.
 
-### Step 2 — Record the voiceover
+### Step 2 — The voiceover
 
-The whole script from `08-six-panel-heygen.md`, straight through, one take, in your own voice.
-1:38. Leave the pauses in — they are written.
+The whole script from `08-six-panel-heygen.md`, straight through, 1:38, with the written pauses
+left in.
 
-Record it **before** you generate, not after. The audio sets the real timing, and you want the
-clips cut to the voice rather than the voice squeezed into the clips.
+**Generated, in your own cloned voice** — ElevenLabs, `Casandra's Cloned Voice`:
+
+| | |
+|---|---|
+| `voice_id` | `bCtP6GbhJ4ZBye4WStg1` |
+| `model_id` | `eleven_v3` — the only one that honors inline direction tags |
+| Cost | ~1,237 credits (~27¢) per take |
+| Flow | https://elevenlabs.io/app/flows/xFJucNmEZYQ1XZRWEuhE |
+
+`eleven_v3` is the reason this works. It reads bracketed tags as **direction**, not as words, so
+the delivery marks in the script translate straight across:
+
+| Script direction | v3 tag |
+|---|---|
+| `[ ... FLAT. DRY ... ]` | `[flat]` `[deadpan]` `[dry]` |
+| `[ ... TIRED ... ]` | `[tired]` `[exhausted]` `[weary]` `[sighs]` |
+| `[ ... LIFT ... ]` | `[emphatic]` `[lifting]` `[strong]` |
+| `[ ... VERY QUIET ... ]` | `[quietly]` `[softly]` |
+| `[ ... PAUSE ... ]` / `//` | ` ... ` — ellipses beat any tag for timing |
+
+**Two things to get right in the text you send it:**
+
+1. Write **`A.I.`**, not `AI`. Unpunctuated, it gets read as a word — "aye" — and the last line of
+   your video is the one place you cannot afford that.
+2. Keep the ellipses. They are doing the pause work, and they are more reliable than any tag.
+
+**Or record it yourself.** Twenty minutes and a quiet room still beats a clone, and this script is
+built on your timing. The generated take is there so you are not blocked, and it is good enough to
+ship. Either way, lay the audio down **before** you generate video — the voice sets the real
+timing, and you want the clips cut to the voice rather than the voice squeezed into the clips.
 
 ### Step 3 — Generate twelve clips
 
