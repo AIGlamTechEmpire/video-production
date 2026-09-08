@@ -1,0 +1,13 @@
+# MCP server URLs and API keys — these contain secrets, never commit them
+.env.mcp
+.env
+
+# Media working files
+*.mp4
+*.mov
+*.wav
+*.aiff
+!assets/**/*.jpg
+!assets/**/*.png
+
+.DS_Store

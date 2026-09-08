@@ -18,7 +18,20 @@ projects/<project-name>/
   assets/               images, audio, reference frames
 scripts/
   build_scripts.py      regenerates 02 and 03 from 01
+  setup-mcp.sh          wires MCP servers into the Claude Code CLI
+docs/
+  CONNECTORS.md         how connectors and MCP are set up here
 ```
+
+## Setup
+
+```bash
+cp .env.mcp.example .env.mcp   # paste your MCP server URLs in
+./scripts/setup-mcp.sh         # --dry-run first if you want to see it
+```
+
+See [`docs/CONNECTORS.md`](docs/CONNECTORS.md) — it covers the difference between claude.ai
+connectors and local CLI servers, which is the part that catches people out.
 
 ## The one rule
 
