@@ -85,5 +85,11 @@ Also already uploaded earlier: the rhinestone denim suit `62c275ab-ea7e-450a-872
 - **Penthouse** is pink chrome, rose-gold mirrored coffee table, pink peonies, cherry-blossom trees, glowing indoor pool, neon-pink holo screens, city skyline at dusk. Room refs: `69b10997-8980-4be3-a3e1-d61c78493847` (a), `d0e167f0-ccf2-4f65-a557-1e16096a0b78` (b). Use these as the home setting.
 - Style refs (pool terrace, sunset): pink satin blazer + pearls `610e1831-e3ea-456b-a7f1-3e0237f47861`; pink brocade suit + rose-gold belt `f5aaeed8-61fc-4461-be4f-a4032f067737`.
 
+## Continuity and storyboard rules (added 2026-12-10, from her feedback on Ep1 v2)
+- **Hair must match the situation.** Penthouse/glam scenes: soft wavy pink-brown hair, NOT Hollywood waves unless she asks. Hospital bed / sick-day scenes: natural, slightly messy wavy pink-brown, no styling, no headband, **no earrings**, little or no makeup, natural lashes.
+- **Lashes: natural to medium.** Never "dramatic" or extra-long. Put "natural lashes" in every prompt.
+- **Camera: real microdrama coverage, never orbiting the room.** Use cuts between close-ups, over-the-shoulder, push-ins, handheld reaction shots, insert shots (monitor, hand, door). No slow orbits or wide sweeping moves.
+- **Build every episode as a storyboard first**: shot list with still frames for her approval (stills are cheap), then video per shot from the approved still as `start_image`. Confirm credits before each step.
+
 ## Credits
 Check the balance before a run and quote with `estimate_video_cost` first. A Soul ID can cost more per generation than plain reference photos, so always quote both ways and show her the difference before asking for her yes. Never spend without it.
