@@ -80,5 +80,10 @@ Pass these as `medias[].value` with role `image_references` (or `start_image`). 
 
 Also already uploaded earlier: the rhinestone denim suit `62c275ab-ea7e-450a-8721-b18627e66a4b` and the SASSY bag `310e692f-428b-4b76-af42-49c60c9a921b`.
 
+## Her designed world (use these; she approved them)
+- **Ting Ting** (Episode 3 assistant, Muse app): pink teddy bear with brown and pink hair, green eyes, pink cable-knit robe with fur trim, mug reading "Pinky". `44abd145-ece6-446e-ae1e-576586906b30`. (Earlier note of a cream plush with pink scarf is superseded unless she says otherwise.)
+- **Penthouse** is pink chrome, rose-gold mirrored coffee table, pink peonies, cherry-blossom trees, glowing indoor pool, neon-pink holo screens, city skyline at dusk. Room refs: `69b10997-8980-4be3-a3e1-d61c78493847` (a), `d0e167f0-ccf2-4f65-a557-1e16096a0b78` (b). Use these as the home setting.
+- Style refs (pool terrace, sunset): pink satin blazer + pearls `610e1831-e3ea-456b-a7f1-3e0237f47861`; pink brocade suit + rose-gold belt `f5aaeed8-61fc-4461-be4f-a4032f067737`.
+
 ## Credits
 Check the balance before a run and quote with `estimate_video_cost` first. A Soul ID can cost more per generation than plain reference photos, so always quote both ways and show her the difference before asking for her yes. Never spend without it.
