@@ -1,5 +1,17 @@
 # BLEED. FEED. NEED. — 7-Minute Keynote (Master Script)
 
+<!-- prompter: BLEED. FEED. NEED. - 7 minute keynote -->
+<!-- runsheet: BLEED. FEED. NEED. -->
+<!-- target: 7:00 -->
+<!-- notes
+The `[INSERT — CTA MECHANIC]` line in [12] is not counted here because it is not written yet.
+Every option in `05-cta-kit.md` runs 8 to 12 seconds spoken, which lands the show at 7:00.
+
+If the live read comes in long, use the OPTIONAL TRIMS list at the bottom of the master,
+in the order given. If it comes in short, the 15-second write-down hold in [07] is the
+one place you can add time without adding words — let it run to 20 seconds.
+-->
+
 **Speaker:** Pinky Floyd — International AI Consultant
 **Runtime target:** 7:00
 **Format:** Stage keynote / vertical camera / teleprompter-safe
