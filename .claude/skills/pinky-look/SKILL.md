@@ -89,6 +89,7 @@ Also already uploaded earlier: the rhinestone denim suit `62c275ab-ea7e-450a-872
 - **Hair must match the situation.** Penthouse/glam scenes: soft wavy pink-brown hair, NOT Hollywood waves unless she asks. Hospital bed / sick-day scenes: natural, slightly messy wavy pink-brown, no styling, no headband, **no earrings**, little or no makeup, natural lashes.
 - **Lashes: natural to medium.** Never "dramatic" or extra-long. Put "natural lashes" in every prompt.
 - **Camera: real microdrama coverage, never orbiting the room.** Use cuts between close-ups, over-the-shoulder, push-ins, handheld reaction shots, insert shots (monitor, hand, door). No slow orbits or wide sweeping moves.
+- **Preferred natural wavy-hair + face reference (she said "this looks more natural"):** loose rose-gold/pink-brown wavy hair, full natural glow, big smile. `cdbe0841-259e-4518-819f-a448c043f799`. Use as the primary face/hair reference for non-hospital scenes instead of the Hollywood-waves photos (02, 07-09). Note: this photo still has dramatic lashes; prompt "natural lashes" and let the shot description override.
 - **Build every episode as a storyboard first**: shot list with still frames for her approval (stills are cheap), then video per shot from the approved still as `start_image`. Confirm credits before each step.
 
 ## Credits
