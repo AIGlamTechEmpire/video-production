@@ -41,3 +41,11 @@ Spoken lines in the paste: "Baby, I thought I was unstoppable." / "Monday humble
 - The earlier clip was cut from her own hook text and opens differently ("This is a video about my sudden
   visit to the hospital…"). It does not match this plan's opening.
 - Seedance 2.5 quote for a 15s 1080p 9:16 clip was 240 credits. A 30s episode in two clips is about 480.
+
+## Episode 1 — generated (Seedance 2.5, 1080p, 9:16, 480 credits)
+- Clip A (0–15s) job `b92a9157-42b8-4d77-b7fe-bd4be61afe8b`: penthouse strut in rhinestone denim + SASSY tote, "Baby, I thought I was unstoppable." → hospital flash → "Monday humbled me!"
+- Clip B (15–30s) job `b9d8c883-d330-41bc-9205-d2a58b499d1b`: Monday morning, clutches side, hospital room, doctor, "I was NOT prepared for!"
+- Stitched: `assets/ep1-full.mp4`
+- References used: denim-suit photo, SASSY bag photo. Not used yet: Volvo EX90 (3 photos), Tracy photo.
+- Tracy for Ep 2: casual denim, **not** the green suit.
+- Known issue: in the hospital scene her face and hair drift from the reference (hair pulled back, a different look).
