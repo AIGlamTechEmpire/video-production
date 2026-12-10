@@ -56,3 +56,29 @@ Seedance 2.5 accepts up to 30 reference images.
 
 ## Open items
 - Photos 03 to 05 and 07 to 09 show chandelier earrings, not PF. If she wants PF earrings in more face references, she should send them.
+
+## Higgsfield media IDs (already uploaded, reuse them, never re-upload)
+Pass these as `medias[].value` with role `image_references` (or `start_image`). They live in Pinky's Higgsfield account, so they work in every session. Uploaded 2026-12-10.
+
+| Photo | media_id |
+|---|---|
+| 01-earring-PF-closeup | `fc42a402-6784-47fd-8b78-deed9f80f54a` |
+| 02-face-hollywood-waves-PF-earrings | `b2217147-e173-4cef-b81e-ba112d5574d0` |
+| 03-face-waves-big-smile | `49bc9ce6-5bfd-476f-b18b-b72947942bba` |
+| 04-face-waves-soft-smirk | `71f2758c-f313-4994-af3a-ec80a8158a46` |
+| 05-face-waves-smile | `c81c8918-66c4-44d3-8413-e6d6d86c89a7` |
+| 06-with-tracy-lobby-walking | `64b1f4e2-9d28-4483-b9d6-a6fc9a5acb80` |
+| 07-face-hollywood-waves-a | `bba63853-1e1a-4ac0-b38e-41f2b6409ac2` |
+| 08-face-hollywood-waves-b | `428a9bdb-1ed6-4285-9bf5-f1ff62ad67e2` |
+| 09-face-hollywood-waves-c | `b28f466f-97d6-4c00-8889-4a7db6cfd79a` |
+| 10-fullbody-floral-coat-walking-profile | `29db9c3e-a4e0-45c5-86e6-ee74befe13a4` |
+| 11-fullbody-floral-coat-front | `db1a1624-8461-4adc-a5d4-f6c010d5aa89` |
+| 12-with-tracy-bar | `b24759a2-4b57-4015-aad9-7f5288a4004f` |
+| 13-car-volvo-ex90-front | `4c06bd0b-08ea-41ee-9415-af7606fae0ea` |
+| 14-car-volvo-ex90-rear | `a2275991-b511-4fb8-aa10-324b524c7a62` |
+| 15-car-volvo-ex90-interior | `7f0eb9f3-ef31-4a0b-bdaf-e37c05d04ae8` |
+
+Also already uploaded earlier: the rhinestone denim suit `62c275ab-ea7e-450a-8721-b18627e66a4b` and the SASSY bag `310e692f-428b-4b76-af42-49c60c9a921b`.
+
+## Credits
+Check the balance before a run and quote with `estimate_video_cost` first. A Soul ID can cost more per generation than plain reference photos, so always quote both ways and show her the difference before asking for her yes. Never spend without it.
