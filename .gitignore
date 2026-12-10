@@ -11,3 +11,4 @@
 !assets/**/*.png
 
 .DS_Store
+.claude/skills/pinky-look/references/
