@@ -33,6 +33,10 @@ cp .env.mcp.example .env.mcp   # paste your MCP server URLs in
 See [`docs/CONNECTORS.md`](docs/CONNECTORS.md) — it covers the difference between claude.ai
 connectors and local CLI servers, which is the part that catches people out.
 
+## Standing rule: video is always 16:9
+
+Every generated video is **16:9 (landscape)**. Never 9:16 unless Pinky asks for a specific vertical cut.
+
 ## The one rule
 
 **Only edit `01-…-master.md`.** The teleprompter file and the run sheet are generated from it:
