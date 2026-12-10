@@ -22,8 +22,8 @@ Format: hook in the first 3 seconds, cliffhanger on the last frame. The diagnosi
 | 6 | 0:12-0:14 | Bedroom, close-up | Handheld CU | SICK | Grimace, breathing hard, shakes head "no" | Breathing |
 | 7 | 0:14-0:17 | Doorway, over-the-shoulder | OTS from behind Tracy (casual denim), her in focus | SICK | Tracy: "We're going. Now." She waves him off: "I'm FINE." | Dialogue |
 | 8 | 0:17-0:20 | Luxury private hospital room, wide then cut | Static wide | SICK, gown | Sits on bed, monitor beeping, hand on side | Monitor |
-| 9 | 0:20-0:24 | Hospital, close-up | Slow push-in on face | SICK | Looks to camera: "And what the doctor discovered..." | Hush, beep |
-| 10 | 0:24-0:28 | Hospital, over-the-shoulder | OTS from behind her, doctor enters with chart | SICK | Doctor stops, serious look, clipboard | Door, footsteps |
+| 9 | 0:20-0:24 | Hospital, close-up | Slow orbit around her face, then a zoom in | SICK | Looks to camera: "And what the doctor discovered..." | Hush, beep |
+| 10 | 0:24-0:28 | Hospital, over-the-shoulder | OTS from behind her, East Indian doctor enters with chart | SICK | Doctor stops, serious look, clipboard | Door, footsteps |
 | 11 | 0:28-0:30 | Hospital, close-up | Static CU, then hard cut to black | SICK | "...I was NOT prepared for!" Doctor starts to speak, black | Silence |
 
 ## Production plan
