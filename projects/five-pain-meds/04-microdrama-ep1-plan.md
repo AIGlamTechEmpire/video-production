@@ -75,3 +75,8 @@ Every episode opens with a hook and ends on a cliffhanger. 16:9, 480p, 30s clips
 - The pain-level rule ("don't take it unless your pain is a 7 to 10") was Muse repeating her own instructions. In the film, frame it as "it kept my schedule and my doctor's instructions straight," and do not present it as medical advice to viewers. Add a plain line: "Not medical advice, ask your doctor."
 - Only show Muse features she listed. Do not invent others.
 - Use real screenshots for the Muse screens, not AI-made fakes.
+
+### Update: the assistant already exists (from Pinky's Muse screenshots)
+- The assistant in Muse is **Ting Ting**: a soft, cream-colored plush-style character with a pink knit scarf and a small gold star. Use this exact character for the Episode 3 "pops out of the phone" shot, not a new design.
+- Need the original, full-size Ting Ting image from Pinky. The screenshot only shows a small round profile crop.
+- Pinky's screenshots and pill-schedule image show private medical details (medication names and times, symptoms). Do not put those in the repo. Before any of it appears on screen, crop or blur the drug names, symptoms and doses, and show only the look and feel of the app.
