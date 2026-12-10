@@ -49,3 +49,29 @@ Spoken lines in the paste: "Baby, I thought I was unstoppable." / "Monday humble
 - References used: denim-suit photo, SASSY bag photo. Not used yet: Volvo EX90 (3 photos), Tracy photo.
 - Tracy for Ep 2: casual denim, **not** the green suit.
 - Known issue: in the hospital scene her face and hair drift from the reference (hair pulled back, a different look).
+
+## The series — three episodes (Pinky's direction, 2026-12-10)
+Every episode opens with a hook and ends on a cliffhanger. 16:9, 480p, 30s clips (90 credits each at 480p). Confirm before every generation.
+
+| Ep | Job | Hook | Cliffhanger |
+|---|---|---|---|
+| 1 | The hospital story | "Baby, I thought I was unstoppable." | Doctor at the bed, "I was NOT prepared for!" Diagnosis not revealed. |
+| 2 | The reveal and coming home | The diagnosis, plain and funny. Tracy (casual denim) and the Volvo ride home. | Home in bed, pain still bad: "Five pain meds and I still could not keep up with my own recovery..." |
+| 3 | Her business: skills inside agents | Her at home in bed, phone in hand. A cuddly futuristic assistant pops out of the phone. | Tease: "Imagine what we could do with YOUR business story." CTA goes in the post description, not the film. |
+
+### Episode 3 content (from Pinky, in her words, not invented)
+- Her point: **use skills inside agents, not just agents.** A marketing agent can run three different skills.
+- Her proof: after the hospital she used the **Muse** app as a medical assistant.
+  - It built her a calendar to take her medication on schedule after she was released.
+  - It set alarms that woke her in the night for doses.
+  - She spoke to it by voice, e.g. "Hey Muse, I didn't take my pill last night." It then re-planned the schedule, so she never had to track it in her head.
+  - It gave her phone numbers and offered to call them.
+  - It made her a picture schedule (not interactive; she says it could have been).
+  - Her line: "It's like I got a nurse sitting right next to my bed."
+- Visual idea: she is in bed at home, looks at her phone, and a cuddly, adorable, futuristic assistant (teddy-bear feel) pops out of the phone and stands beside her, even massaging her shoulder.
+- Needed from Pinky: Muse screenshots and the schedule image it made.
+
+### Guardrails for Ep 3
+- The pain-level rule ("don't take it unless your pain is a 7 to 10") was Muse repeating her own instructions. In the film, frame it as "it kept my schedule and my doctor's instructions straight," and do not present it as medical advice to viewers. Add a plain line: "Not medical advice, ask your doctor."
+- Only show Muse features she listed. Do not invent others.
+- Use real screenshots for the Muse screens, not AI-made fakes.
