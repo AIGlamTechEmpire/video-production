@@ -1,0 +1,43 @@
+# Microdrama Episode 1 — Plan (pasted from ChatGPT, kept as received)
+
+Status: **waiting on reference images.** No generation has been run from this plan.
+
+## Rules carried in the paste
+- Episode 1 ends on a cliffhanger. **Do not reveal the diagnosis until Episode 2.**
+- The hospital bedrail opening is a *proposed* cinematic reconstruction. Everything else keeps the
+  established storyline, wardrobe and character references.
+- Business CTA goes in the Facebook post description, **not** inside the film.
+
+## Beat map (timecodes as pasted — the 0:00–0:15 block was not in the paste)
+| Time | Beat |
+|---|---|
+| 0:00–0:15 | **MISSING from paste.** Presumably the opening that sets up "Baby, I thought I was unstoppable." |
+| ~0:xx, 2–3s | The interruption: sudden flash of the hospital bed, heart monitor sounds. VO: "Monday humbled me!" |
+| 15–20s | Cinematic orbit around Pinky, smiling and enjoying life. Monday morning in the luxurious penthouse bedroom. Abrupt music cut. |
+| 20–25s | She jumps out of bed, clutching her side in pain. Dramatic environmental sounds. |
+| 25–30s | Hospital room. Doctor approaches the bed with the diagnosis. VO: "I was NOT prepared for!" |
+| End | Cliffhanger. Cut before the diagnosis. |
+
+Spoken lines in the paste: "Baby, I thought I was unstoppable." / "Monday humbled me!" / "I was NOT prepared for!"
+
+## Facebook post description (as pasted)
+> Real experience. Cinematic storytelling. AI-powered production.
+>
+> This microdrama is based on my recent hospital experience, creatively reconstructed using AI.
+>
+> Imagine what we could do with YOUR business story.
+>
+> AI GlamTech Empire™ — We turn your stories into cinematic microdramas that give people a reason to stop scrolling, watch and connect with your brand.
+
+## Needed from Pinky before generating
+1. Pinky reference image(s) — face and wardrobe for the penthouse scenes.
+2. Penthouse bedroom reference.
+3. Hospital room / bed reference.
+4. Doctor reference (or say to generate one).
+5. The missing 0:00–0:15 beat, or confirm it should be built from the lines above.
+6. Whether this replaces the earlier 15s hook clip (`hf_20261210_154826_2d656778…`) or both are kept.
+
+## Notes
+- The earlier clip was cut from her own hook text and opens differently ("This is a video about my sudden
+  visit to the hospital…"). It does not match this plan's opening.
+- Seedance 2.5 quote for a 15s 1080p 9:16 clip was 240 credits. A 30s episode in two clips is about 480.
