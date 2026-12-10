@@ -37,6 +37,10 @@ connectors and local CLI servers, which is the part that catches people out.
 
 Every generated video is **16:9 (landscape)**. Never 9:16 unless Pinky asks for a specific vertical cut.
 
+Every generation is the **lowest resolution (480p)**, never 720p or 1080p, unless Pinky asks for a final high-res render.
+
+On every shot: Pinky wears her **PF diamond-and-pearl earrings**, and her face and rose-gold wavy hair stay locked to her face reference photos.
+
 ## The one rule
 
 **Only edit `01-…-master.md`.** The teleprompter file and the run sheet are generated from it:
