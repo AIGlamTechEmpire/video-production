@@ -90,6 +90,7 @@ Also already uploaded earlier: the rhinestone denim suit `62c275ab-ea7e-450a-872
 - **Lashes: natural to medium.** Never "dramatic" or extra-long. Put "natural lashes" in every prompt.
 - **Camera: real microdrama coverage, never orbiting the room.** Use cuts between close-ups, over-the-shoulder, push-ins, handheld reaction shots, insert shots (monitor, hand, door). No slow orbits or wide sweeping moves.
 - **Preferred natural wavy-hair + face reference (she said "this looks more natural"):** loose rose-gold/pink-brown wavy hair, full natural glow, big smile. `cdbe0841-259e-4518-819f-a448c043f799`. Use as the primary face/hair reference for non-hospital scenes instead of the Hollywood-waves photos (02, 07-09). Note: this photo still has dramatic lashes; prompt "natural lashes" and let the shot description override.
+- **Hospital master still (she made it herself, approved):** close-up in a luxury private hospital room, natural wavy rose-gold/pink-brown hair, no earrings, bare face, soft pink gown, warm wood-panel walls, window with curtains, cream bed. `595eec2a-1b2a-4ecb-b806-26bf55545991`. Use as the reference for ALL hospital shots (it beats my generated stills for face and room).
 - **Build every episode as a storyboard first**: shot list with still frames for her approval (stills are cheap), then video per shot from the approved still as `start_image`. Confirm credits before each step.
 
 ## Credits
