@@ -5,7 +5,7 @@ Quote: 3 credits per second, minimum 4 s per clip. Trim extra seconds when stitc
 | # | Length | Camera move | Line / sound |
 |---|---|---|---|
 | 1 | 5 s | Steadicam walks backward in front of her, handheld feel | "Baby, I thought I was unstoppable." upbeat music |
-| 2 | 4 s (use ~1 s) | Locked-off extreme close-up on the monitor | Beep |
+| 2 | 4 s (use all 4, let it rest) | Locked-off extreme close-up on the monitor, very slow drift in, no cut | Steady, calm beep |
 | 3 | 4 s | Static close-up, shallow focus, slow rack focus to her eyes | "Monday humbled me!" music cuts to silence |
 | 4 | 4 s | Locked-off wide, slow push-in toward the bed | Room tone, phone buzz |
 | 5 | 4 s | Handheld, cut on action as she jumps up | Gasp, bed rustle |
@@ -16,4 +16,4 @@ Quote: 3 credits per second, minimum 4 s per clip. Trim extra seconds when stitc
 | 10 | 4 s | Over-the-shoulder, doctor steps into frame, slight push-in | Door, footsteps |
 | 11 | 4 s | Slow push-in on her face, hard cut to black | "...I was NOT prepared for!" |
 
-Total about 46 s of generation, about 138 credits, trimmed to roughly 30 s in the edit.
+Total about 46 s of generation, about 138 credits. Shot 2 is kept at its full length so it can breathe; trim the others to land near 35 s.
